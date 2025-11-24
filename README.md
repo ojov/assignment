@@ -4,7 +4,7 @@ In this assignment, you will practice using nested conditionals (if, elif, else)
 	•	Each script contains a TODO comment where you must implement the nested conditional logic.
 
 ## ⚙️ How to Complete Each Assignment
-1. Open the assignment script
+1. *Open the assignment script*
 
     Example: assignments/assignment1.py
 
@@ -45,7 +45,7 @@ Read the task description (inside the script or README):
     git push origin main
    ```
    
-6. Tips
+6. **Tips**
 	1.	Indentation matters! Python uses indentation to define nested blocks.
 	2.	Lowercase inputs if the instructions suggest it (starter code usually does input().lower()).
 	3.	Test edge cases manually if unsure (e.g., invalid inputs, boundary ages, etc.).
